@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Cool Homepage</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+/* Reset */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{min-height:100vh;background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);overflow-x:hidden;color:white;}
+
+/* Floating Shapes */
+.shape{position:absolute;border-radius:50%;opacity:0.4;animation:float 8s infinite ease-in-out;z-index:1;}
+.shape1{width:60px;height:60px;background:#ff512f;top:10%;left:15%;animation-delay:0s;}
+.shape2{width:100px;height:100px;background:#dd2476;top:70%;left:70%;animation-delay:2s;}
+.shape3{width:40px;height:40px;background:#00c6ff;top:50%;left:30%;animation-delay:4s;}
+.shape4{width:80px;height:80px;background:#ff512f;top:20%;left:80%;animation-delay:6s;}
+@keyframes float{0%{transform:translateY(0px) rotate(0deg);}50%{transform:translateY(-40px) rotate(180deg);}100%{transform:translateY(0px) rotate(360deg);}}
+
+/* Navbar */
+nav{position:fixed;top:0;width:100%;background:rgba(0,0,0,0.4);backdrop-filter:blur(10px);display:flex;justify-content:center;gap:25px;padding:15px;z-index:5;border-bottom:1px solid rgba(255,255,255,0.2);}
+nav a{color:white;text-decoration:none;font-weight:600;transition:0.3s;}
+nav a:hover{color:#ff512f;transform:scale(1.1);}
+
+/* Main Card */
+.card{position:relative;z-index:2;background: rgba(255,255,255,0.1);backdrop-filter: blur(10px);padding:40px;border-radius:25px;text-align:center;box-shadow: 0 15px 40px rgba(0,0,0,0.4);margin-top:100px;}
+.card h1{font-size:28px;margin-bottom:15px;animation:slideDown 1s ease;}
+.card p{opacity:0.9;margin-bottom:25px;animation:slideUp 1s ease;}
+.card button{padding:12px 30px;border:none;border-radius:30px;background: linear-gradient(135deg,#ff512f,#dd2476);color:white;font-size:16px;cursor:pointer;transition:0.3s;margin:5px;}
+.card button:hover{transform: scale(1.1);box-shadow:0 10px 25px rgba(0,0,0,0.5);}
+@keyframes fadeIn{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+@keyframes slideDown{from{opacity:0;transform:translateY(-20px);}to{opacity:1;transform:translateY(0);}}
+@keyframes slideUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+
+section{padding:80px 20px;text-align:center;z-index:2;position:relative;}
+h2{font-size:24px;margin-bottom:30px;color:#ff512f;}
+
+/* Gaming Cards */
+.games{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.game-card{background: rgba(255,255,255,0.1);backdrop-filter: blur(10px);padding:20px;width:200px;border-radius:20px;transition:0.3s;cursor:pointer;}
+.game-card:hover{transform:scale(1.05);box-shadow:0 10px 25px rgba(0,0,0,0.5);}
+.game-card img{width:100%;border-radius:15px;margin-bottom:10px;}
+.game-card h3{margin-bottom:10px;font-size:18px;}
+
+/* Social Buttons */
+.socials{display:flex;justify-content:center;gap:20px;}
+.socials a{color:white;font-size:24px;text-decoration:none;transition:0.3s;}
+.socials a:hover{color:#ff512f;transform:scale(1.2);}
+
+/* Footer */
+footer{padding:20px;text-align:center;color:rgba(255,255,255,0.7);font-size:14px;background:rgba(0,0,0,0.2);position:relative;z-index:2;}
+
+/* Responsive */
+@media(max-width:600px){.games{flex-direction:column;align-items:center;}.card{margin-top:150px;}}
+</style>
+</head>
+<body>
+
+<!-- Floating Shapes -->
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
+<div class="shape shape4"></div>
+
+<!-- Navbar -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#gaming">Gaming</a>
+  <a href="#youtube">YouTube</a>
+  <a href="#instagram">Instagram</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- Home Section -->
+<div class="card" id="home">
+  <h1>🔥 Welcome to My Cool Website!</h1>
+  <p>This is an interactive homepage with animations, games, and social links.</p>
+  <button onclick="alert('Clicked Home Button 😎')">Click Me</button>
+</div>
+
+<!-- Gaming Section -->
+<section id="gaming">
+  <h2>🎮 Gaming Zone</h2>
+  <div class="games">
+    <div class="game-card" onclick="alert('Free Fire Clicked!')">
+      <img src="https://via.placeholder.com/200x120.png?text=Free+Fire" alt="Free Fire">
+      <h3>Free Fire</h3>
+    </div>
+    <div class="game-card" onclick="alert('PUBG Clicked!')">
+      <img src="https://via.placeholder.com/200x120.png?text=PUBG" alt="PUBG">
+      <h3>PUBG</h3>
+    </div>
+    <div class="game-card" onclick="alert('Among Us Clicked!')">
+      <img src="https://via.placeholder.com/200x120.png?text=Among+Us" alt="Among Us">
+      <h3>Among Us</h3>
+    </div>
+  </div>
+</section>
+
+<!-- YouTube Section -->
+<section id="youtube">
+  <h2>📺 YouTube</h2>
+  <div class="socials">
+    <a href="https://youtube.com" target="_blank">YouTube</a>
+  </div>
+</section>
+
+<!-- Instagram Section -->
+<section id="instagram">
+  <h2>📸 Instagram</h2>
+  <div class="socials">
+    <a href="https://instagram.com" target="_blank">Instagram</a>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <h2>📬 Contact</h2>
+  <p>Email: example@gmail.com</p>
+  <p>Phone: +91 1234567890</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  &copy; 2026 My Cool Website. All Rights Reserved.
+</footer>
+
+</body>
+</html>
